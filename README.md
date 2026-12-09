@@ -52,3 +52,7 @@
 | **Intégration & Architecture CSS**  | Maîtrise de **StyleX** ou **Tailwind CSS**, design responsive (mobile-first conseillé pour le mode _Pass & Play_), cohérence graphique. | **5 pts** |
 | **Animations & Micro-interactions** | Pertinence et fluidité des animations (transitions d'écrans, liste, révélation du tirage) via la lib choisie.                           | **5 pts** |
 | **Expérience Utilisateur (UX)**     | Parcours anti-spoiler fonctionnel, clarté des retours utilisateurs (messages d'erreur, états vides).                                    | **4 pts** |
+
+# Cadeau
+
+[css-wrapped-2026](https://chrome.dev/css-wrapped-2026)
